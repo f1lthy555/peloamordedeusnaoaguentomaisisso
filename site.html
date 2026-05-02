@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <title>Calculadora de Gorjeta</title>
+    <link rel="stylesheet" type="text/css" href="style.css">
+    <script src="scrypt.js"></script>
+    <link scr="" rel="stylesheet" href="5c38d3d9fe7df946e1c847b7adc0ddbe">
+</head>
+<body>
+    <div class="container">
+ <h1>Calculadora de Gorjeta Automática</h1>
+        <label>Valor da Total:</label>
+        <input type="number" id="billAmount" placeholder="Ex: R$100.00">
+        <label>Porcentagem (%):</label>
+        <input type="number" id="tipPercentage" placeholder="Ex: 10%">
+        <label>Quantidade de Pessoas:</label>
+        <input type="number" id="numPeople" placeholder="Ex: 2">
+        <br><br>
+        <button onclick="calculateTip()">Calcule Aqui!</button>
+        <h2 id="tipAmount"></h2>
+        <h2 id="totalAmount"></h2>
+        <h2 id="perPerson"></h2>
+    </div>
+</body>
+</html>
